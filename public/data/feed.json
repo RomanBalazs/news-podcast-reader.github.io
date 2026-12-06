@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-06T05:56:30.247Z",
+  "generatedAt": "2026-12-06T15:22:20.201Z",
   "items": [
+    {
+      "id": "6340dcc86a924a0f442cfbfa",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Darkside Detective: Backside of The Moon - Official Case 3 Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=886pE9z9rIM",
+      "publishedAt": "2026-12-06T15:00:07.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "886pE9z9rIM",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "7393fecfa21c73babebe3c84",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Fortnite - Official Infinite Battle Royale First-Person LTM Trailer",
+      "url": "https://www.youtube.com/watch?v=jADlIieSzio",
+      "publishedAt": "2026-12-06T14:42:17.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "jADlIieSzio",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "b30092d52921f563c8e936be",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "summary": "Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nFrom the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, software, and subscriptions.\nEnter the Framework Laptop 12. Framework's entry-level laptop is back after its debut last year, and the 12-inch convertible remains a charmer (just look at those colors). In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reade …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "5d5b07d67e744614c134acad",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here.\nHow it started\nAlthough many people associate year-end app recaps with Spotify, the trend didn't exactly start there. The music streaming platform may have popularized it, but it made its first mainstream appearance - albeit a rocky one - with Facebook.\nIn 2012, Facebook launched Year in Review, which not only highlighted the trending topics, events, and public figures on its platform but also provided a custom l …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "192540eaf7803587570f5494",
       "sourceId": "the-verge-tech",
@@ -282,20 +338,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "ff22cb4f75314174a1d6afaa",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099, watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone, fighting with John Gruber about social media on The Talk Show, finally  …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "1dfd0980d570a6420902833c",
       "sourceId": "ign-youtube",
       "sourceName": "IGN YouTube",
@@ -307,48 +349,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "PtKOANf8w2o",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "b25dad3e4c06b21705121c63",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Marvel Contest of Champions: Empire of Doom Saga Part 2 - Official Doom and Devastation Trailer",
-      "url": "https://www.youtube.com/watch?v=5Iorbpula_g",
-      "publishedAt": "2026-12-05T03:50:57.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "5Iorbpula_g",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "fff9e1e4a65031db6cddc22b",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Aaron Paul fist bumping Royd in Dispatch is now canon. #dispatch #aaronpaul #mechaman #gaming #ign",
-      "url": "https://www.youtube.com/shorts/M-slfkF9KKw",
-      "publishedAt": "2026-12-05T02:25:08.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "0fabc79d3f099d979db1a7a1",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "publishedAt": "2026-12-04T23:32:35.000Z",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.\nWhat's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
       "spotifyEpisodeId": null
     }
   ]
