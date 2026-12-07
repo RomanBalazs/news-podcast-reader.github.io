@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-06T23:57:00.517Z",
+  "generatedAt": "2026-12-07T06:57:19.315Z",
   "items": [
+    {
+      "id": "e3e8ae1dd07caccc533f97d3",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer",
+      "url": "https://www.youtube.com/watch?v=B_NlZzHa0og",
+      "publishedAt": "2026-12-07T03:00:26.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "B_NlZzHa0og",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "872ce263f3a94ab80f093f01",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "publishedAt": "2026-12-07T01:05:21.000Z",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups harmed by the defendants. Instead, a Justice Department spokesperson told The Times that the money was placed in a National Park Service bank account, specifically set up to collect anonymous donations for Trump's pet projects.\nThe Times also pointed out that there was no public acknowledgment that the 2024 sett …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "5cad0c6713fec4a5408ab8c3",
       "sourceId": "the-verge-tech",
@@ -321,34 +349,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "XlVPR-7W524",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "81754a015c67ed76627da02c",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Gran Turismo 7 - Official December Update 1.73 Trailer",
-      "url": "https://www.youtube.com/watch?v=nofrayd7Hlk",
-      "publishedAt": "2026-12-05T16:00:10.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "nofrayd7Hlk",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "b419ef8fc1c8a06574af73d0",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching its hardware synth, the company has also gotten into the world of virtual instruments with Pistil and Orchid V.\nWhile Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots. Befor …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
       "spotifyEpisodeId": null
     }
   ]
