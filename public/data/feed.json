@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-12T21:36:43.306Z",
+  "generatedAt": "2026-12-13T11:49:01.625Z",
   "items": [
+    {
+      "id": "112b2c766536202c67123dc6",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Ranking EVERY MCU Movie Since Endgame (Some Highs and MANY Lows)",
+      "url": "https://www.youtube.com/watch?v=7PaONwXBhD8",
+      "publishedAt": "2026-12-13T11:00:19.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "7PaONwXBhD8",
+      "spotifyEpisodeId": null
+    },
     {
       "id": "8a96aca7f952b1b9811745f1",
       "sourceId": "ign-youtube",
@@ -317,20 +331,6 @@
       "title": "This Star Wars RPG getting remade is a BIG deal",
       "url": "https://www.youtube.com/shorts/0JqKQEqti7k",
       "publishedAt": "2026-12-12T00:31:21.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "e4e74037d656bf5569691406",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "GTA 6's Rafi Silver really couldn't tell us about being in the game",
-      "url": "https://www.youtube.com/shorts/vanR6H5jrAw",
-      "publishedAt": "2026-12-12T00:29:54.000Z",
       "summary": null,
       "imageUrl": null,
       "category": "gaming",
