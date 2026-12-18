@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-18T04:01:23.210Z",
+  "generatedAt": "2026-12-18T12:00:23.561Z",
   "items": [
+    {
+      "id": "da3570a8ddced4d140665400",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "publishedAt": "2026-12-18T11:55:56.000Z",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish domestic hardware production in partnership with US manufacturer Key Tronic.\nThe rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024. According to Ar …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "d31b1ea77a777dfec7a1470a",
       "sourceId": "ign-youtube",
@@ -332,20 +346,6 @@
       "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
       "publishedAt": "2026-12-17T19:15:00.000Z",
       "summary": "The latest MacBook Air is an excellent laptop for most people. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nApple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB of storage has returned to its Black Friday low of $999.99 ($300 off) at Amazon and Costco, which is the best price we’ve seen since Apple raised hardware prices in June. The larger 15-inch model is also currently on sale at Amazon and Costco starting at $1,199.99 ($300 off) with 16GB of RAM and 512GB of storage.\nApple MacBook Air 13 (M5)\n\nWhere to Buy:\n\n $1299 $999 at Amazon (512GB)\n $1299 $999.99 at Costco (512GB)\n\n\nApple MacBook Air (15-inch, M5, 2026)\n\nWhere to Buy:\n\n $1499 $1199.99 at Amazon (512GB)\n $1499 $1199.99 at Costco (512GB)\n\nThe latest MacBook Air offers several upgrades over the aforementioned Neo, making it a more versatile laptop for everyday work and play. Thanks to its more powerful M5 chip and expanded RAM, it should remain a capable laptop for years to come, one better able to handle more demanding tasks. In fact, my colleague Antonio G. Di Benedetto was able to import more than 1,000 50-megapixel RAW photos into Lightroom Classic while exporting a 4K video and downloading a game on Steam with 17 Chrome tabs open. It still didn’t crash, though it did slow considerably. That said, if you regularly tackle that kind of workload, you’re better off with a MacBook Pro.\nIn addition to being more powerful, Apple added a few other features that make the Air more convenient for day-to-day use. Its extra storage gives you more room for large files, while its two Thunderbolt 4 ports allow for faster data transfers and let you connect up to two external monitors. Its MagSafe charging port keeps both ports free when charging, while its larger, higher-resolution 13.6-inch display makes it easier to see details when editing photos. It also offers better speakers and a backlit keyboard, and yet, despite all those extras, it’s just as lightweight as the Neo and even a little thinner.\nRead our full M5 MacBook Air review.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "1257be00d306f106d930b747",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "publishedAt": "2026-12-17T18:53:08.000Z",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.\nJust days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty …\nRead the full story at The Verge.",
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
