@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-20T11:40:34.251Z",
+  "generatedAt": "2026-12-20T16:52:14.207Z",
   "items": [
+    {
+      "id": "816cc85f630df527d22d5215",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "The Extreme Physical Methods Aaron Taylor-Johnson Used for Werwulf's Transformation Scenes",
+      "url": "https://www.youtube.com/watch?v=BH_Rfaa29cg",
+      "publishedAt": "2026-12-20T14:15:00.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "BH_Rfaa29cg",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "188541c4497a8a791c5ac0eb",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "summary": "Unfortunately, only the black version of the Ace is steeply discounted right now. | Photo: Chris Welch / The Verge\t\n\nThe best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source with select Sonos soundbars. However, despite having slightly fewer features, the Ace are still a fantastic choice, especially now that they’re available in black for $229 ($120 off) from Amazon, Best Buy, and Sonos. \nSonos Ace\n\nWhere to Buy:\n\n $349 $229 at Amazon (black)\n $349 $229 at Sonos (black)\n $349 $229 at Best Buy (black)\n\nWhile the Ace fall just below the Ultra in terms of audio quality and their ability to silence outside distractions, the premium over-ear headphones are still some of the best you can get at this price point, with great sound and an excellent transparency mode. They’ll come in handy for anyone who wants (or needs) to privately listen to movies, TV shows, or game audio so they don’t bother housemates.\nThe Ace are a better buy now than they were when they launched in 2024, too. The company’s mobile app was in a disastrous state back then, but it’s improved tremendously over the last year or so, and Sonos has introduced more features to the Ace since their initial release. For example, instead of only working with its then-$1,000 Arc, you can now pair them with the company’s full lineup of soundbars. Also, each soundbar can pair with two pairs of Ace headphones instead of just one, as was the case at launch. If you’re okay with missing out on the Ace Ultra’s enhanced audio-swapping feature, you’ll probably be happy you spent nearly half of the price on the original Ace.\nRead our full Sonos Ace review.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "3444eccef30551945741a98d",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "summary": "Image: Getty Images | Getty Images\t\n\nThis is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027.\nHow it started\nHours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations.\nBut the order, titled \"Unleashing American Energy,\" also included anot …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "93a05ad6d1f0a571c310ae84",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\nIn a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "6641cb0d3d28c27c6361f414",
       "sourceId": "ign-youtube",
@@ -282,20 +338,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "2abd7bb0735a499c60c8595d",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "publishedAt": "2026-12-18T23:04:08.000Z",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "7549a6c4afbc0f31cd7d9d2b",
       "sourceId": "ign-youtube",
       "sourceName": "IGN YouTube",
@@ -307,48 +349,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "eCvUpjNfIxU",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "0ef284358ae7ba9ed0e94599",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "publishedAt": "2026-12-18T22:37:33.000Z",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "047d11979416eb8892c08b4f",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "PS5 Is Doing So Well, Sony Doesn't Feel Pressured to Release PS6 - IGN Daily Fix",
-      "url": "https://www.youtube.com/watch?v=kUI1mmHY5qc",
-      "publishedAt": "2026-12-18T22:26:46.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "kUI1mmHY5qc",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "f1c2570068448e87d21076c8",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "publishedAt": "2026-12-18T19:01:12.000Z",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.\nVampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros.-like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
       "spotifyEpisodeId": null
     }
   ]
