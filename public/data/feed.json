@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-19T20:54:41.638Z",
+  "generatedAt": "2026-12-20T03:46:09.278Z",
   "items": [
+    {
+      "id": "2a1b2255dc330539a69e96e7",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Avatar Legends: The Fighting Game - Official Tagah Character Trailer",
+      "url": "https://www.youtube.com/watch?v=2NNMAkVn5Xs",
+      "publishedAt": "2026-12-20T00:30:13.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "2NNMAkVn5Xs",
+      "spotifyEpisodeId": null
+    },
     {
       "id": "83f552566c2ccf5626f42166",
       "sourceId": "ign-youtube",
@@ -321,20 +335,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "P-DGIYlKYhs",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "c5fb275044512d2752987ed0",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Control: Resonant - Official Photo Mode Showcase Trailer",
-      "url": "https://www.youtube.com/watch?v=TBrAxmX8Z1E",
-      "publishedAt": "2026-12-18T20:30:18.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "TBrAxmX8Z1E",
       "spotifyEpisodeId": null
     },
     {
