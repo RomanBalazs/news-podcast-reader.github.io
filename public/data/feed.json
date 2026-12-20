@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-20T03:46:09.278Z",
+  "generatedAt": "2026-12-20T11:40:34.251Z",
   "items": [
+    {
+      "id": "6641cb0d3d28c27c6361f414",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "GTA 6's Mandy Reacts to Mandy Memes",
+      "url": "https://www.youtube.com/watch?v=rqqjFbg5oow",
+      "publishedAt": "2026-12-20T11:00:08.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "rqqjFbg5oow",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "cac8bf0013846cc094294510",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "10 Things To Know About Wuthering Waves: Embers of the Everbright",
+      "url": "https://www.youtube.com/watch?v=Pc5gF3f3ixY",
+      "publishedAt": "2026-12-20T04:05:20.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "Pc5gF3f3ixY",
+      "spotifyEpisodeId": null
+    },
     {
       "id": "2a1b2255dc330539a69e96e7",
       "sourceId": "ign-youtube",
@@ -307,34 +335,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "kUI1mmHY5qc",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "8533c933d4dba63582dd4ca0",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Path of Exile 2 Review So Far - Impressions After the First Week of 1.0",
-      "url": "https://www.youtube.com/watch?v=trCH-t4Fy5w",
-      "publishedAt": "2026-12-18T22:22:41.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "trCH-t4Fy5w",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "7e4088b9d2496fe53918cc04",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Gang of Frogs - Official Public Playtest Trailer",
-      "url": "https://www.youtube.com/watch?v=P-DGIYlKYhs",
-      "publishedAt": "2026-12-18T21:30:21.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "P-DGIYlKYhs",
       "spotifyEpisodeId": null
     },
     {
