@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-20T21:07:31.906Z",
+  "generatedAt": "2026-12-21T04:04:53.866Z",
   "items": [
+    {
+      "id": "4a8aa4b14962d4ccb5f70c8e",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.\nWhat happened next? A team of AI agents tha …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "7eb812d55a012834e10e2303",
       "sourceId": "the-verge-tech",
@@ -248,20 +262,6 @@
       "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "publishedAt": "2026-12-19T14:00:00.000Z",
       "summary": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings\t\n\nA video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they \"were curious why a TV's software would specifically mention an independent review website.\" But suspicious doesn't necessarily mean malicious. And the presence of the Rtings name in firmware isn't an automatic indication that companies are trying to game the benchmarks. Most of them weren't.\n …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "52809db3818c63ae0fe7a207",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman's excellent new stand-up special, becoming surprisingly emotional at an XKCD comic, turning my Xteink reader into an MP3 player with Crossfade, listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem, and once again getting dangerously close to buying an iPhone Duo.\n …\nRead the full story at The Verge.",
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
