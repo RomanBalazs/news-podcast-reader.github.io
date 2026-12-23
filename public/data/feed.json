@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-22T22:45:37.779Z",
+  "generatedAt": "2026-12-23T04:53:47.732Z",
   "items": [
+    {
+      "id": "29922314c412296bf5b66e40",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Maiden Blood - Official Trailer (2027)",
+      "url": "https://www.youtube.com/watch?v=8IfZGNkAARM",
+      "publishedAt": "2026-12-23T02:00:19.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "8IfZGNkAARM",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "a3ce3a2cb95856f9b7691275",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "The Taco Bell Nacho Fries statue completed its cross-country tour. Presented by @TacoBell",
+      "url": "https://www.youtube.com/shorts/fKTx1fTS1xM",
+      "publishedAt": "2026-12-22T23:10:50.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "2846a50dfb0a3fcc1e9e6a98",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "\"Look at my voice with that butt!\" Lexie Shoaibi was excited to see how HOT Mandy is in GTA 6! #gta6",
+      "url": "https://www.youtube.com/shorts/VuudqeOaMDM",
+      "publishedAt": "2026-12-22T22:57:14.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "7571fd01ee9efb6603c3257c",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \n\"We've agree …\n\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "b2cc0bedef6cbc6322708fe9",
       "sourceId": "ign-youtube",
@@ -212,20 +268,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "d4468e009022241114643788",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Pragmata - Official Cup Noodles Pack Trailer",
-      "url": "https://www.youtube.com/watch?v=gLswxlE4pnY",
-      "publishedAt": "2026-12-22T16:30:15.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "gLswxlE4pnY",
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "bc816fd12700b93a798ff491",
       "sourceId": "the-verge-tech",
       "sourceName": "The Verge",
@@ -240,20 +282,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "fc2c72dd7d891d9e51e581c6",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Tomb Raider: Legacy of Atlantis - Official The Narrative Layer Behind the Scenes Clip",
-      "url": "https://www.youtube.com/watch?v=8fI0DYtT_HA",
-      "publishedAt": "2026-12-22T15:30:19.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "8fI0DYtT_HA",
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "cc9c8fc597dbf6545862f5fa",
       "sourceId": "the-verge-tech",
       "sourceName": "The Verge",
@@ -265,20 +293,6 @@
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "80cbb150af19f2b88bf35042",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "YAHAHA! You've found the trailer for the The Legend of Zelda movie!",
-      "url": "https://www.youtube.com/shorts/xP35NW4-Cug",
-      "publishedAt": "2026-12-22T14:46:06.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "",
       "spotifyEpisodeId": null
     },
     {
@@ -332,20 +346,6 @@
       "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
       "publishedAt": "2026-12-22T13:00:00.000Z",
       "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it. Second, there weren't many of those people, and there probably never would be.\nAt its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "baddc5a5321843623d0b6a20",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "The danger in Surprise",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "publishedAt": "2026-12-22T12:30:00.000Z",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning to convert a 418,400-square-foot warehouse on the outskirts of town into a 1,500-bed immigrant detention facility. \"It's very hard to shut up student council kids,\" she told me, but everyone went silent.\nOvers knew the warehouse well; she walked past it every day on her way to school. The two buildings were only a little over a  …\nRead the full story at The Verge.",
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
