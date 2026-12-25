@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-25T04:46:04.750Z",
+  "generatedAt": "2026-12-25T13:05:56.567Z",
   "items": [
+    {
+      "id": "77bacd5364704aa749164999",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.\nNvidia, founded in 1993, actually …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "a515c29284ca92616efcca95",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images\t\n\nVolkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year.\nGiven this is a corporation that breezed through Dieselgate and the $33.3 billion in penalties that came along with it, that's truly saying something. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business. This  …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "3a5b06346359d2dd06c0d7b7",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "Harry Potter and the Philosopher’s Stone Review: Episodes 1 & 2",
+      "url": "https://www.youtube.com/watch?v=HvYB_kdoZ1Q",
+      "publishedAt": "2026-12-25T09:01:21.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "HvYB_kdoZ1Q",
+      "spotifyEpisodeId": null
+    },
     {
       "id": "227c9afc5a6e28b425ddbfe1",
       "sourceId": "ign-youtube",
@@ -268,20 +310,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "bb1334184d58d5b2159fd8e1",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "publishedAt": "2026-12-23T21:40:44.000Z",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. \nIts post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for \"Starshiel …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "1bb40f5a7e6b863c3d525d54",
       "sourceId": "ign-youtube",
       "sourceName": "IGN YouTube",
@@ -293,20 +321,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "oGCaH4Hn4tc",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "16ec5c194cca38dc081674b2",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "publishedAt": "2026-12-23T21:09:22.000Z",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously - even though Tesla had once promised this would be a common practice by now. The company had been racing against the clock in order to win a bet against YouTuber Marques \"MKBHD\" Brownlee, who had said he would shave his head if Tesla delivered a Cybercab to a private owner for less than $30,000 before 2027. \nBut the useful …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
       "spotifyEpisodeId": null
     },
     {
@@ -335,20 +349,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "p4BIFE88dTc",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "afa72b6872dcc3c1dc82cac5",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "Monster Hunter Outlanders - Official Yumia Adventurer Skill Overview Trailer",
-      "url": "https://www.youtube.com/watch?v=SvIHldkYEhw",
-      "publishedAt": "2026-12-23T19:00:11.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "SvIHldkYEhw",
       "spotifyEpisodeId": null
     }
   ]
