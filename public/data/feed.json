@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-26T04:42:28.700Z",
+  "generatedAt": "2026-12-26T12:29:08.024Z",
   "items": [
+    {
+      "id": "b3c4adb611cb2cdd3db55da3",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.\nI tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC 400 4Matic. Both models are compelling, but the Mercedes surprised me as being likely the better all-around SUV, even if it manages closer to 340 miles on a charge. The Mercedes becomes the most purely luxurious EV in the compact SUV class, with an astute ride-and-handling balance, a sumptuous interior, and a dazzling wide-scre …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "2bae9db7607c2a510f8cba2b",
       "sourceId": "ign-youtube",
@@ -276,20 +290,6 @@
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "publishedAt": "2026-12-24T12:00:00.000Z",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "e097a387de0872cb80dae4df",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "publishedAt": "2026-12-24T11:27:03.000Z",
-      "summary": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge\t\n\nThe FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply.\nXtra and the other companies on the list produce cameras and drones that are, shall we say, uncannily similar to DJI's. They popped up after DJI was banned from the US market in late 2025, and appear to be a way to circumvent the restrictions on importing and selling DJI products.\nThe FCC launched an investigation into eight of the companies in July, first proposing $25 …\nRead the full story at The Verge.",
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
