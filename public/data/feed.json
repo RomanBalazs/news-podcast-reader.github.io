@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-29T23:07:17.574Z",
+  "generatedAt": "2026-12-30T05:02:54.558Z",
   "items": [
+    {
+      "id": "b76b12dfd9061e0b8019e3ed",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "summary": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images\t\n\nThe Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.\nThe White House has tried to frame its strikes on Cuba as necessary for \"securing the Western Hemisphere\" - including the Straits of Florida and Yucatán Channel through which 94 percent of LNG pass, according to a map it posted on X Monday.\nBut the safety of those shipping routes didn't become a tangible concern until …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "237f55d22948e330be438a30",
       "sourceId": "the-verge-tech",
@@ -220,20 +234,6 @@
       "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging stuff.\nYou Can See Everything, a two-and-a-half-hour meta documentary, broke $100 million at the box office. Two 20-something directors, Obsession's Curry Barker (27) and Backrooms' Kane Parsons (21), made their studio debuts with blockbuster horror films that brought Zoomers to the cinema. Christopher Nolan's Th …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "a956ebcbbb3e45b6c9b449c6",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.\nIn an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that ran b …\nRead the full story at The Verge.",
       "imageUrl": null,
       "category": "tech",
       "youtubeVideoId": null,
