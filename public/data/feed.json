@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2027-01-01T14:32:24.038Z",
+  "generatedAt": "2027-01-01T23:18:55.371Z",
   "items": [
+    {
+      "id": "29c42a683fcbfbefb504e761",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. \nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.\nOn December 15th, the company says it detected a \"cybersecurity incident …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "cdbc99ad4c3b12b3b588a7ee",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to $1,199, while the 1TB version now costs $350 more, going from $1,449 to $1,799.\nThis marks yet another price increase in the wave of hikes across the tech industry over the past year, as AI demands put a strain on the memory and storage markets. It also makes Google's Pixel 11 lineup even more expensive, as the devices already launched at higher  …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "62e64521c383e37ba3299f46",
+      "sourceId": "ign-youtube",
+      "sourceName": "IGN YouTube",
+      "type": "video",
+      "title": "The Biggest Game Releases of 2027",
+      "url": "https://www.youtube.com/watch?v=Yc5RO4QmF4I",
+      "publishedAt": "2027-01-01T17:00:19.000Z",
+      "summary": null,
+      "imageUrl": null,
+      "category": "gaming",
+      "youtubeVideoId": "Yc5RO4QmF4I",
+      "spotifyEpisodeId": null
+    },
+    {
+      "id": "8f05a6d6818501ed4471cfed",
+      "sourceId": "the-verge-tech",
+      "sourceName": "The Verge",
+      "type": "article",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it collects information about how users interact with a platform.\nThe admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios, Anthropic recently removed a tool called \"Glistening …\nRead the full story at The Verge.",
+      "imageUrl": null,
+      "category": "tech",
+      "youtubeVideoId": null,
+      "spotifyEpisodeId": null
+    },
     {
       "id": "10bf0dde2f3391723e908bf3",
       "sourceId": "the-verge-tech",
@@ -282,20 +338,6 @@
       "spotifyEpisodeId": null
     },
     {
-      "id": "71f0e0efb61814e190861a93",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "publishedAt": "2026-12-30T22:59:07.000Z",
-      "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images\t\n\nAfter initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.\nDozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections, it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
       "id": "931c8648f97826720966f557",
       "sourceId": "ign-youtube",
       "sourceName": "IGN YouTube",
@@ -307,48 +349,6 @@
       "imageUrl": null,
       "category": "gaming",
       "youtubeVideoId": "",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "1fd3c23bbcaa637502c8e110",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "publishedAt": "2026-12-30T18:25:25.000Z",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that \"at the time of listing, is reasonably expected to resolve principally based on a death of an individual.\"\nThe move comes just weeks after a soldie …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "886fb5f97c95accf34fa8f26",
-      "sourceId": "ign-youtube",
-      "sourceName": "IGN YouTube",
-      "type": "video",
-      "title": "The GTA 3 cover art was changed at the last minute to avoid controversy after 9/11 #repost #gta #ign",
-      "url": "https://www.youtube.com/shorts/RyRLbwR0ds8",
-      "publishedAt": "2026-12-30T17:05:35.000Z",
-      "summary": null,
-      "imageUrl": null,
-      "category": "gaming",
-      "youtubeVideoId": "",
-      "spotifyEpisodeId": null
-    },
-    {
-      "id": "a67c3f937aa3ebe8dd881de8",
-      "sourceId": "the-verge-tech",
-      "sourceName": "The Verge",
-      "type": "article",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "publishedAt": "2026-12-30T15:23:46.000Z",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement.\nThe lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms \"addictive\" to kids by design. Meta ag …\nRead the full story at The Verge.",
-      "imageUrl": null,
-      "category": "tech",
-      "youtubeVideoId": null,
       "spotifyEpisodeId": null
     }
   ]
